@@ -1,0 +1,52 @@
+{
+  "target": "Final recorded resolution strictly more than 24 hours after opening; project threshold, not actual SLA.",
+  "features": [
+    "priority",
+    "category",
+    "contact_type",
+    "impact",
+    "urgency"
+  ],
+  "model": "Logistic regression, one-hot encoded categorical intake features",
+  "model_use": "Offline historical evaluation only. Conflicting or unavailable initial values and censored cases limit production validity. Do not use for clinical or autonomous decisions.",
+  "train_n": 13894,
+  "validation_starts": "2016-04-28",
+  "test_starts": "2016-05-12",
+  "threshold": 0.549976930395855,
+  "threshold_rule": "Lowest score whose flagged share on validation is at most 20%, including ties. Held-out share can differ.",
+  "validation": {
+    "n": 3009,
+    "rate_over_24h": 0.22100365569956795,
+    "average_precision": 0.32006506671608836,
+    "pr_baseline_prevalence": 0.22100365569956795,
+    "roc_auc": 0.644534437629911,
+    "brier": 0.22357266860085773,
+    "alert_fraction": 0.17148554336989033,
+    "alert_precision": 0.3817829457364341,
+    "alert_recall": 0.2962406015037594,
+    "confusion_tn_fp_fn_tp": [
+      2025,
+      319,
+      468,
+      197
+    ]
+  },
+  "held_out_test": {
+    "n": 4472,
+    "rate_over_24h": 0.365608228980322,
+    "average_precision": 0.49107145763900345,
+    "pr_baseline_prevalence": 0.365608228980322,
+    "roc_auc": 0.6489323584481603,
+    "brier": 0.22992101044385277,
+    "alert_fraction": 0.23076923076923078,
+    "alert_precision": 0.5552325581395349,
+    "alert_recall": 0.3504587155963303,
+    "confusion_tn_fp_fn_tp": [
+      2378,
+      459,
+      1062,
+      573
+    ]
+  },
+  "sklearn_version": "1.8.0"
+}

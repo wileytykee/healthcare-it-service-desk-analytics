@@ -1,21 +1,25 @@
 # Healthcare IT Service Desk Analytics
 
-A portfolio simulation using **Power BI, Excel, SQL, and Python** to find where IT support tickets take longest to resolve and recommend where to investigate first.
+**Decision:** Where should an IT service desk manager investigate first to reduce ticket delays?
 
-| Incidents | Valid durations | Median resolution | Over 24 hours |
-|---:|---:|---:|---:|
-| 24,918 | 23,362 | 22.1 hours | 11,290 (48.3% of valid durations) |
+**Recommendation:** Start with Category 46. Category 53 had the most delayed tickets, but Category 46 had almost as many delays (1,289 vs. 1,344) and nearly twice the median resolution time (52.87 vs. 27.13 hours). Review handoffs and queue ownership before changing routing.
 
-**Recommendation:** Investigate Category 46 first. It had 1,289 delays, a 59.5% delay rate, and a 52.87-hour median. Review tickets for gaps in ownership and handoffs before piloting a routing change. The analysis does not establish what caused the delays.
+![Results at a glance: 24,918 incidents, 22.1-hour median, 48.3% over 24 hours, and a side-by-side comparison of Categories 46 and 53](assets/results-at-a-glance.svg)
 
-## Open the project
+*Results summary from the verified dataset. The editable report was tested in Windows Power BI Desktop.*
 
-[**Download the complete portfolio ZIP**](./Tykee-Wiley-Healthcare-IT-Portfolio.zip) and extract it. Start with `START HERE.md`.
+## Review the case study
 
-- **No Power BI?** Open `05 - Power BI and Dashboard/Offline Dashboard/index.html` for the interactive dashboard.
-- **Power BI Desktop:** Open `05 - Power BI and Dashboard/Healthcare IT.pbip`, then select **Home → Refresh** on the first open. The headline measures and three slicers were verified in Windows Power BI Desktop.
-- **Reproduce the analysis:** Open the Excel workbook, run the SQLite queries, or read the decision brief and verification results in the numbered folders.
+| Start here | What you’ll see |
+|---|---|
+| [Findings and recommendations](docs/decision-brief.md) | Why Category 46 is the first investigation and how to test a routing change. |
+| [Technical notes](docs/technical-notes.md) | Event-to-incident transformation, definitions, and a cross-tool reconciliation example. |
+| [SQL](methods/analysis.sql) · [Verification](docs/verification-results.txt) | Query logic and checks against source data, Excel, SQLite, and Power BI. |
+| [Model evaluation](methods/model-evaluation.json) · [Review queue](methods/review-queue.py) | Chronological testing and a human review workflow with duplicate protection. |
+| [Download the complete project ZIP](./Tykee-Wiley-Healthcare-IT-Portfolio.zip) | Editable Power BI report, offline dashboard, Excel workbook, SQLite database, data, and scripts. |
 
-The project includes a chronological delay-model evaluation and a tested offline human-review queue. It does not claim to be deployed in a hospital or in Microsoft Power Automate.
+## Run the dashboard
 
-**Data:** Amaral, Fantinato & Peres, [Incident management process enriched event log](https://doi.org/10.24432/C57S4H), UCI Machine Learning Repository, CC BY 4.0. The hospital setting is simulated using anonymized IT-company support records. No patient data. Twenty-four hours is a project benchmark, not a service-level agreement.
+Extract the ZIP. Open **05 - Power BI and Dashboard → Healthcare IT.pbip** in Power BI Desktop on Windows and select **Home → Refresh** on the first open. For a browser-only demo, open **05 - Power BI and Dashboard → Offline Dashboard → index.html** from the extracted folder.
+
+**Scope:** A simulated hospital IT use case built with anonymized IT-company records. No patient data, actual hospital SLA, or production deployment. Source: Amaral, Fantinato & Peres, [Incident management process enriched event log](https://doi.org/10.24432/C57S4H), UCI Machine Learning Repository, CC BY 4.0.

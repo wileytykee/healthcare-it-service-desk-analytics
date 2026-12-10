@@ -1,0 +1,14 @@
+PASS | Rebuilt raw event grain and resolution KPI independently: 141,712 events, 24,918 incidents, 23,362 valid, 11,290 delayed, 1,556 excluded.
+PASS | Every cleaned record reconciles; blank, exact-24-hour and negative/missing timestamp treatment checked.
+PASS | SQLite integrity verified. Three filter slices agree with independent incident calculations.
+DETAIL | April 2016 + Moderate + Category 46 = (737, 728, 445)
+PASS | Excel ZIP/XML intact, 8 KPI caches reconcile, trend chart exists, no cached sheet errors.
+PASS | Native Power BI embedded snapshot matches source rows; report path, theme, field bindings and 11 nonoverlapping visual boxes checked.
+PASS | Model split/evaluation reconciles and local workflow passed insert, duplicate, and preserve-reviewed tests.
+PASS | Offline dashboard JavaScript: initial render, three filters, empty state, strict 24h, and reset. Filtered slice: {"total":737,"valid":728,"excluded":9,"late":445,"rate":0.6112637362637363,"median":68.525,"p90":673.81667,"reopened":4}
+PASS | 18 native Power BI report/project JSON files passed Microsoft schema validation, including nested visual and query definitions.
+PASS | Native Windows Power BI Desktop: open the PBIP and select Home > Refresh. All four cards, category table, trend chart, recommendation, and three slicers rendered with no visual errors.
+PASS | Native report slicers for month, priority and category changed visuals and reset to full totals.
+PASS | Native DAX: 24,918 incidents, 23,362 valid durations, 11,290 strictly over 24 hours, 22.1-hour median; displayed P90 381.6 hours and delay rate 48.3%.
+PASS | Native DAX: April 2016 + 3 - Moderate + Category 46 = 737 incidents, 728 valid, 445 delayed (61.1%), median 68.53 hours.
+NOT DEPLOYED | Microsoft Power Automate cloud flow. The local human-review queue was tested.
