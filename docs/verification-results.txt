@@ -12,3 +12,5 @@ PASS | Native report slicers for month, priority and category changed visuals an
 PASS | Native DAX: 24,918 incidents, 23,362 valid durations, 11,290 strictly over 24 hours, 22.1-hour median; displayed P90 381.6 hours and delay rate 48.3%.
 PASS | Native DAX: April 2016 + 3 - Moderate + Category 46 = 737 incidents, 728 valid, 445 delayed (61.1%), median 68.53 hours.
 NOT DEPLOYED | Microsoft Power Automate cloud flow. The local human-review queue was tested.
+PASS | Priority-mix check: SQLite and independent Python agreed on 59.37% vs 52.60%, an unrounded +6.77 pp gap. Common priority support verified.
+PASS | Review-budget replay matches known outcomes for all 4,472 unique holdout IDs; confirmed 20 slots surfaced 10 score-first, 16 priority-first, and 8 oldest-first delays.
