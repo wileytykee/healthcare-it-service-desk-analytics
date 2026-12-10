@@ -17,7 +17,7 @@
 | [SQL](methods/analysis.sql) · [Verification](docs/verification-results.txt) | Query logic and checks against source data, Excel, SQLite, and Power BI. |
 | [Priority-mix check](docs/priority-sensitivity.md) | Tests whether the category recommendation holds when both categories get the same priority weights. |
 | [Review-capacity test](docs/review-capacity.md) · [Model evaluation](methods/model-evaluation.json) | At 20 review slots, priority-first surfaced 16 later delays versus 10 for the model. Keep priority-first. |
-| [Download the complete project ZIP](./Tykee-Wiley-Healthcare-IT-Portfolio.zip) | Editable Power BI report, offline dashboard, Excel workbook, SQLite database, data, and scripts. |
+| [Download the core project ZIP](./Tykee-Wiley-Healthcare-IT-Portfolio.zip) | Editable Power BI report, offline dashboard, Excel workbook, SQLite database, data, and scripts. The two newer decision tests are linked above. |
 
 ## Run the dashboard
 
