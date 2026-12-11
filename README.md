@@ -4,6 +4,14 @@
 
 **Recommendation:** Start with Category 46. Category 53 had the most delayed tickets, but Category 46 had almost as many delays (1,289 vs. 1,344) and nearly twice the median resolution time (52.87 vs. 27.13 hours). Review handoffs and queue ownership before changing routing. The delay-rate gap remains **6.8 percentage points** after applying the same priority mix to both categories.
 
+## Power BI dashboard
+
+![Full Power BI dashboard with four KPI cards, month, priority and category filters, a category comparison, a monthly trend and the recommendation](assets/power-bi-dashboard.png)
+
+*Exported from Power BI Desktop with all filters cleared. The incident card rounds 24,918 to 25K. Filters work in the editable report, not in this image.*
+
+## Results at a glance
+
 ![Results at a glance: 24,918 incidents, 22.1-hour median, 48.3% over 24 hours, and a side-by-side comparison of Categories 46 and 53](assets/results-at-a-glance.svg)
 
 *Results summary from the verified dataset. The editable report was tested in Windows Power BI Desktop.*
